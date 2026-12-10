@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book Your Call | Lean Body Academy</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../assets/styles.css">
+<script src="../assets/config.js"></script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '676943404381828');
+fbq('track', 'PageView');
+// Lead: only when they've arrived here from the opt in form, not from a shared or direct link
+(function () {
+  var p = new URLSearchParams(location.search), came = !!p.get('email');
+  try { came = came || !!JSON.parse(sessionStorage.getItem('lb_lead') || '{}').email; } catch (x) {}
+  if (came) fbq('track', 'Lead');
+})();
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=676943404381828&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>/* REPS funnel tracking */(function(){try{var k="reps_v",v;try{v=localStorage.getItem(k);if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem(k,v)}}catch(e){v=Math.random().toString(36).slice(2)}var q=new URLSearchParams(location.search),b=JSON.stringify({f:"73d5eaa7-592f-4d6c-8d87-bb781bbcd05f",v:v,r:document.referrer,s:q.get("utm_source")||"",w:innerWidth});navigator.sendBeacon?navigator.sendBeacon("https://repshealthgrowth.com/api/track",b):fetch("https://repshealthgrowth.com/api/track",{method:"POST",body:b,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
+</head>
+<body>
+
+<div style="position:relative">
+
+  <header class="nav" style="border-bottom:0">
+    <div class="wrap">
+      <img class="logo" src="../assets/img/logo.png" alt="Lean Body Academy">
+      <div class="steps" aria-label="Step 2 of 3">
+        <div class="step done"><b><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#070707" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></b><span>Apply</span></div>
+        <div class="step-line on" aria-hidden="true"></div>
+        <div class="step now"><b>2</b><span>Book Your Call</span></div>
+        <div class="step-line" aria-hidden="true"></div>
+        <div class="step"><b>3</b><span>Confirm</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- NEXT STEP: BOOK -->
+    <section id="book" style="position:relative;padding:70px 0 120px">
+      <div class="glow" style="top:260px;width:900px;height:460px;opacity:.13" aria-hidden="true"></div>
+      <div class="wrap" style="position:relative;max-width:1060px">
+        <div style="max-width:860px;margin:0 auto;text-align:center">
+          <span class="pill"><i></i><span id="hello">Application Received</span></span>
+          <h1 class="disp" style="font-size:clamp(40px,5.4vw,80px);line-height:.95;margin-top:22px">Next Step: Book Your <span class="red">Free Fat Loss Strategy Call.</span></h1>
+          <p class="muted" style="font-size:18px;line-height:1.6;margin:20px auto 0;max-width:600px">Pick a time that suits you. Josh will go through your application, get to know your goals and show you exactly how he'd help you drop 15-20lbs of belly fat.</p>
+        </div>
+
+        <div class="cal-card" style="margin-top:52px">
+          <div class="card-top" style="left:48px;right:48px" aria-hidden="true"></div>
+          <div class="cal-inner" id="cal">
+            <!-- Calendly inline widget begin -->
+            <div class="calendly-inline-widget" id="cal-widget" data-url="https://calendly.com/jbperformance/vision-call-clone" style="min-width:320px;height:700px;"></div>
+            <script>
+              // Before Calendly loads: fill in their name, email and phone from the opt in, and match the brand colour.
+              (function () {
+                var el = document.getElementById('cal-widget'), p = new URLSearchParams(location.search), lead = {};
+                try { lead = JSON.parse(sessionStorage.getItem('lb_lead') || '{}'); } catch (x) {}
+                var q = new URLSearchParams({ hide_gdpr_banner: '1', primary_color: 'ff4545' });
+                var name = p.get('name') || lead.name, email = p.get('email') || lead.email, phone = p.get('phone') || lead.phone;
+                if (name) q.set('name', name);
+                if (email) q.set('email', email);
+                if (phone) q.set('a1', phone);
+                el.setAttribute('data-url', el.getAttribute('data-url') + '?' + q.toString());
+              })();
+            </script>
+            <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+            <!-- Calendly inline widget end -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <img src="../assets/img/logo.png" alt="Lean Body Academy">
+    <div><a href="#">Privacy</a> <span style="padding:0 8px">|</span> <a href="#">Terms And Conditions</a></div>
+    <div>© <span id="yr">2026</span> Lean Body Academy</div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var cfg = window.FUNNEL_CONFIG || {};
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Details from the opt in (URL first, then session as a fallback)
+  var p = new URLSearchParams(location.search), lead = {};
+  try { lead = JSON.parse(sessionStorage.getItem('lb_lead') || '{}'); } catch (x) {}
+  var name = p.get('name') || lead.name || '', email = p.get('email') || lead.email || '', phone = p.get('phone') || lead.phone || '';
+  if (name) document.getElementById('hello').textContent = 'Application Received, ' + name.split(' ')[0];
+
+  // Send them to the confirmation page as soon as a booking is made
+  window.addEventListener('message', function (e) {
+    if (e.origin.indexOf('calendly.com') === -1 || !e.data || e.data.event !== 'calendly.event_scheduled') return;
+    window.location.href = '../confirmed.html' + (name ? '?name=' + encodeURIComponent(name) : '');
+  });
+})();
+</script>
+</body>
+</html>

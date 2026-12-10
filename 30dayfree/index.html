@@ -253,7 +253,7 @@
       try { fetch(cfg.leadWebhookUrl, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(lead) }); } catch (x) {}
     }
     nextBtn.disabled = true;
-    window.location.href = '../watch.html?' + new URLSearchParams({ name: name, email: email, phone: fullPhone }).toString();
+    window.location.href = 'book.html?' + new URLSearchParams({ name: name, email: email, phone: fullPhone }).toString();
   });
 
   // Collage
